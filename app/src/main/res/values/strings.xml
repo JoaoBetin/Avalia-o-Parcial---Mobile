@@ -1,18 +1,47 @@
 <resources>
-    <string name="app_name">Lista organizadora.</string>
+    <string name="app_name">Bora!</string>
+
     <string name="eyebrow">MENOS ESQUECIMENTOS, MAIS TRANQUILIDADE</string>
     <string name="home_title">Tudo pronto\npara sair?</string>
     <string name="home_description">Escolha uma lista e confira o que vai com você.</string>
-    <string name="lists_heading">Suas listas</string>
-    <string name="home_note">Listas prontas para facilitar sua próxima saída.</string>
+    <string name="ready_lists_heading">Listas prontas</string>
+    <string name="my_lists_heading">Minhas listas</string>
+    <string name="my_lists_empty">Você ainda não criou nenhuma lista. Toque em “Nova lista” para montar a sua.</string>
+    <string name="home_empty_title">Nenhuma lista por aqui</string>
+    <string name="home_empty_description">Crie sua primeira lista para começar a conferir.</string>
     <string name="list_number">%1$02d</string>
     <string name="item_count">Itens: %1$d · Abrir lista →</string>
-    <string name="back">← Voltar às listas</string>
+    <string name="new_checklist">Nova lista</string>
+
+    <string name="loading_lists">Carregando listas…</string>
+    <string name="error_load">Não foi possível carregar as listas.</string>
+    <string name="try_again">Tentar novamente</string>
+    <string name="back">← Voltar</string>
+
     <string name="progress_count">Conferidos: %1$d de %2$d</string>
     <string name="keep_checking">Um item de cada vez.</string>
-    <string name="all_ready">Tudo conferido</string>
+    <string name="all_ready">Tudo conferido. Bora!</string>
     <string name="reset">Desmarcar todos</string>
+    <string name="delete_checklist">Excluir lista</string>
+    <string name="deleting">Excluindo…</string>
+    <string name="error_delete">Não foi possível excluir a lista. Tente novamente.</string>
     <string name="session_note">As marcações valem enquanto esta lista estiver aberta. Ao sair dela, você pode começar de novo.</string>
     <string name="not_found">Lista não encontrada</string>
     <string name="not_found_description">Volte e escolha uma das listas disponíveis.</string>
+
+    <string name="new_checklist_title">Monte sua lista</string>
+    <string name="field_title">Nome da lista</string>
+    <string name="field_description">Descrição (opcional)</string>
+    <string name="field_item_title">Item</string>
+    <string name="field_item_note">Observação do item (opcional)</string>
+    <string name="add_item">Adicionar item</string>
+    <string name="remove_item">Remover</string>
+    <string name="items_heading">Itens da lista</string>
+    <string name="items_empty">Nenhum item adicionado ainda.</string>
+    <string name="error_title_required">Informe um nome para a lista.</string>
+    <string name="error_items_required">Adicione pelo menos um item.</string>
+    <string name="error_item_title_required">Informe o nome do item.</string>
+    <string name="save_checklist">Salvar lista</string>
+    <string name="saving">Salvando…</string>
+    <string name="error_save">Não foi possível salvar a lista. Tente novamente.</string>
 </resources>

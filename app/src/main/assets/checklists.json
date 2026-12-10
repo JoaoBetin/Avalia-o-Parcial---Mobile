@@ -1,0 +1,40 @@
+[
+  {
+    "id": "trabalho",
+    "title": "Dia de trabalho",
+    "description": "Saia com o essencial para um dia organizado.",
+    "items": [
+      { "id": "chaves", "title": "Chaves" },
+      { "id": "carteira", "title": "Carteira e documento" },
+      { "id": "celular", "title": "Celular" },
+      { "id": "carregador", "title": "Carregador", "note": "Confira se está na mochila." },
+      { "id": "garrafa", "title": "Garrafa de água" },
+      { "id": "lanche", "title": "Lanche", "note": "Uma pausa fica melhor com algo na bolsa." }
+    ]
+  },
+  {
+    "id": "academia",
+    "title": "Hora do treino",
+    "description": "Prepare a bolsa antes de sair.",
+    "items": [
+      { "id": "garrafa", "title": "Garrafa de água" },
+      { "id": "toalha", "title": "Toalha" },
+      { "id": "tenis", "title": "Tênis" },
+      { "id": "roupa", "title": "Roupa para trocar", "note": "Inclua uma sacola para a roupa usada." },
+      { "id": "cadeado", "title": "Cadeado", "note": "Se o armário da academia precisar." }
+    ]
+  },
+  {
+    "id": "viagem",
+    "title": "Fim de semana fora",
+    "description": "Uma lista curta para uma escapada tranquila.",
+    "items": [
+      { "id": "documento", "title": "Documento" },
+      { "id": "passagem", "title": "Passagens ou reserva", "note": "Confira horário e endereço." },
+      { "id": "roupas", "title": "Roupas e roupa de dormir" },
+      { "id": "higiene", "title": "Escova e pasta de dentes" },
+      { "id": "carregador", "title": "Carregador" },
+      { "id": "chaves", "title": "Chaves de casa" }
+    ]
+  }
+]
