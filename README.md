@@ -7,7 +7,7 @@ Toda a interface é feita em Jetpack Compose, sem layouts XML, em uma única Act
 ## Pré-requisitos
 
 - Android Studio Narwhal 3 Feature Drop (2025.1.3) ou mais recente
-- JDK 17 ou superior (o JDK que vem com o Android Studio serve)
+- JDK 17 a 21 (o JDK que vem com o Android Studio serve)
 - Android SDK Platform 36 (o Android Studio oferece a instalação ao sincronizar)
 - Aparelho ou emulador com Android 7.0 (API 24) ou superior
 
@@ -25,9 +25,10 @@ O projeto não usa chaves de API, senhas nem qualquer credencial, então não h�
 
 O Gradle precisa saber onde está o Android SDK. Ao abrir o projeto no Android Studio o arquivo `local.properties` é criado sozinho, e sem ele basta definir a variável `ANDROID_HOME` com o caminho do SDK.
 
-Linux e macOS:
+Linux e macOS (o `chmod` só é necessário na primeira vez, caso o terminal responda “Permission denied”):
 
 ```bash
+chmod +x gradlew
 ./gradlew :app:assembleDebug
 ```
 
@@ -96,7 +97,7 @@ Cada tela tem uma função `Route`, que obtém o ViewModel e coleta o estado, e 
 
 ## Respostas às observações da avaliação parcial
 
-- **Comandos do README.** Os comandos antigos eram só para Windows e o `gradlew` não tinha permissão de execução no repositório. Agora o arquivo está marcado como executável e o README traz os comandos para Linux, macOS e Windows.
+- **Comandos do README.** Os comandos antigos eram só para Windows e o `gradlew` não tinha permissão de execução no repositório. Agora o `gradlew` está marcado como executável no Git, o README traz os comandos para Linux, macOS e Windows, e inclui o `chmod +x gradlew` caso a permissão se perca ao copiar o projeto.
 - **Por que não RecyclerView na Home.** Na versão em Views as listas eram só três e foram infladas em um `LinearLayout`. Nesta versão a Home e as demais telas usam `LazyColumn`, que tem o mesmo papel do RecyclerView no Compose, compondo apenas os itens visíveis e usando `key` estável para cada lista.
 - **Busca O(n) no `ChecklistMocks`.** O repositório agora guarda as listas em um `Map` indexado pelo ID (`associateByTo(LinkedHashMap())`), então `findById` é O(1). O `LinkedHashMap` mantém a ordem de exibição.
 
